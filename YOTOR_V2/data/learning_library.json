@@ -1,0 +1,16 @@
+{
+    "topics": {
+        "PING": {
+            "sessions": [
+                {
+                    "date": "2026-12-06",
+                    "title": "NOTES ABOUT PING",
+                    "notes": "Ping is a network command used to test another device or host can be access over the IP , COMMAND --> ping IP",
+                    "outcome": "ping helps to test a device or a host is ready to resposnse using it's command",
+                    "explain": "",
+                    "practice": ""
+                }
+            ]
+        }
+    }
+}
